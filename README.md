@@ -2,17 +2,18 @@
 
 **`Accountant, KMP®, Master's in Project Management. Consultor de Manutenção com expertise em gestão ágil e melhoria contínua.`**
 
-Profissional com mais de 15 anos de carreira na interseção entre governança corporativa, gestão de processos e performance operacional — com histórico comprovado em ambientes de alta complexidade, múltiplas filiais e contratos de grande porte.
+Profissional com mais de 18 anos na interseção entre governança corporativa, gestão de processos e performance operacional, em ambientes de múltiplas filiais e contratos de grande porte. Contador de formação, MBA em Gestão de Projetos (USP), Lean Six Sigma Green Belt e KMP®.
 
-Atuo como Controller de Governança e Processos, conectando estratégia, dados e operação para gerar resultados mensuráveis. Minha base é sólida: sou Contador, com MBA em Gestão de Projetos pela USP e Mestrando pelo Instituto Politécnico do Porto, certificado em Lean Six Sigma Green Belt e KMP®.
+Atualmente atuo como Controller de Processos e Governança, reportando ao CEO. Lidero o projeto de criação do BI Frota, plataforma própria de Business Intelligence que reúne utilização, custo e rodagem da frota por filial e contrato, com metas, alertas automáticos de desvio e testes automatizados que reduzem o risco de divergência nos cálculos. O projeto segue PMBOK e Lean Six Sigma, usa IA no desenvolvimento sob especificação e testes, e está em validação. A frota é o primeiro processo de uma agenda mais ampla de governança e melhoria contínua.
 
-O que entrego na prática:
-Estruturo e implanto sistemas de governança orientados a dados — desde a modelagem de KPIs e OKRs até a criação de painéis executivos com alertas automáticos de desvio. Tenho experiência comprovada na gestão de ativos (CAPEX/OPEX), controle de contratos por margem e rentabilidade, e desenvolvimento de políticas de renovação de frota com projeção de 12 meses.
+O que entrego na prática: modelagem de KPIs e OKRs, painéis executivos com alertas automáticos de desvio, gestão de ativos (CAPEX/OPEX), controle de contratos por margem e rentabilidade e política de renovação de frota com projeção de 12 meses.
 
-Na Localiza&Co, liderei a estratégia regional de infraestrutura em 8 estados, atingindo saving recorrente de 10% no OPEX, NPS interno acima de 85% e índice de disponibilidade de ativos superior a 80% — entregando performance com governança em escala.
+Na Localiza&Co, liderei a estratégia regional de infraestrutura em 8 estados, com saving recorrente de 10% no OPEX e NPS interno acima de 85%. Antes, à frente da administração regional, conduzi uma equipe multidisciplinar com pesquisa de clima organizacional acima de 90%.
 
-Ao longo da carreira, migrei intencionalmente do papel de executor para o de arquiteto de soluções — profissional que diagnostica, estrutura e lidera a implantação de modelos de governança, sem se perder nos detalhes técnicos. Meu valor está na capacidade de traduzir complexidade operacional em linguagem estratégica e em decisões de negócio.
-Busco posições de liderança onde governança, dados e performance se encontram — como Head de Controladoria, Controller Sênior ou Gerente de Governança e Processos.
+Busco posições de liderança em controladoria e governança, como Head de Controladoria, Controller Sênior ou Gerente de Governança e Processos.
+
+Especialidades: Governança Corporativa · Gestão de Processos (BPM) · Mapeamento de Processos · KPIs e OKRs · Indicadores de Performance · Planejamento Estratégico · Asset Management · CAPEX/OPEX · Business Intelligence · Data Driven · Gestão de Projetos · Gestão de Mudanças · Lean Six Sigma · Controladoria Estratégica · Gestão de Stakeholders
+
 ### 🎓 Formação Acadêmica
 
 **Graduação** - Ciência Contábeis com Ênfase em Informática, Centro Superior do Pará (CESUPA);
